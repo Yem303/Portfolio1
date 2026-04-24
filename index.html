@@ -1,0 +1,651 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — PECH BUNNA Graphic Designer</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        fontFamily: {
+          serif: ['"Playfair Display"', 'serif'],
+          sans: ['"DM Sans"', 'sans-serif'],
+        },
+        colors: {
+          amber: {
+            pale: '#e8941a',
+            dark: '#5c2d0e',
+            mid: '#8b4513',
+            glow: '#c0621a',
+          },
+          dark: {
+            900: '#0d0705',
+            800: '#140b05',
+            700: '#1e1008',
+            600: '#2a160b',
+            500: '#3a1f0e',
+          }
+        },
+        keyframes: {
+          slide: {
+            '0%':   { transform: 'translateX(0)' },
+            '100%': { transform: 'translateX(-50%)' },
+          },
+          fadeUp: {
+            '0%':   { opacity: '0', transform: 'translateY(32px)' },
+            '100%': { opacity: '1', transform: 'translateY(0)' },
+          },
+          pulse_ring: {
+            '0%, 100%': { opacity: '0.4', transform: 'scale(1)' },
+            '50%':       { opacity: '0.8', transform: 'scale(1.04)' },
+          }
+        },
+        animation: {
+          slide:      'slide 22s linear infinite',
+          fadeUp:     'fadeUp 0.7s ease forwards',
+          pulse_ring: 'pulse_ring 3s ease-in-out infinite',
+        }
+      }
+    }
+  }
+</script>
+<style>
+  body { background-color: #0d0705; color: #e5d0b0; font-family: 'DM Sans', sans-serif; }
+  .reveal { opacity: 0; transform: translateY(32px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .skill-bar { transition: width 1.2s cubic-bezier(.4,0,.2,1); }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 right-0 z-50 border-b border-amber-dark/40 bg-dark-900/80 backdrop-blur-md">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <a href="#" class="font-serif text-amber-pale font-bold tracking-wide text-lg">Portfolio(2025–2026)</a>
+    <ul class="hidden md:flex gap-6 text-sm font-medium text-amber-pale/80">
+      <li><a href="#" class="hover:text-amber-pale transition-colors flex items-center gap-1.5"><i class="fa-solid fa-house text-xs"></i> Home</a></li>
+      <li><a href="#about" class="hover:text-amber-pale transition-colors flex items-center gap-1.5"><i class="fa-solid fa-circle-info text-xs"></i> About</a></li>
+      <li><a href="#skills" class="hover:text-amber-pale transition-colors flex items-center gap-1.5"><i class="fa-solid fa-laptop-code text-xs"></i> Skills</a></li>
+      <li><a href="#projects" class="hover:text-amber-pale transition-colors flex items-center gap-1.5"><i class="fa-solid fa-diagram-project text-xs"></i> Projects</a></li>
+      <li><a href="#contact" class="hover:text-amber-pale transition-colors flex items-center gap-1.5"><i class="fa-solid fa-envelope text-xs"></i> Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="pt-16">
+
+  <!-- HERO -->
+  <section class="min-h-[92vh] flex items-center max-w-6xl mx-auto px-6 py-20 gap-12">
+    <div class="flex-1 animate-fadeUp">
+      <div class="inline-flex items-center gap-2 text-amber-pale/80 text-sm font-medium bg-amber-dark/20 border border-amber-dark/40 rounded-full px-4 py-1.5 mb-8">
+        <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+        Available for work
+      </div>
+      <h1 class="font-serif text-5xl md:text-7xl font-bold leading-tight text-amber-pale/95 mb-6">
+        Welcome to<br>
+        my <em class="italic text-amber-pale">creative</em><br>
+        portfolio
+      </h1>
+      <p class="text-amber-pale/60 text-lg max-w-md mb-10 leading-relaxed">
+        I specialize in designing modern graphics, and creative visual experiences that leave a lasting impression.
+      </p>
+      <div class="flex gap-3">
+        <a href="https://www.facebook.com/share/1NrKfJaRTQ/?mibextid=wwXIfr" title="Facebook"
+           class="w-11 h-11 rounded-full border border-amber-dark/50 bg-amber-dark/20 flex items-center justify-center text-amber-pale/70 hover:bg-amber-pale hover:text-dark-900 hover:border-amber-pale transition-all duration-300">
+          <i class="fa-brands fa-facebook-f text-sm"></i>
+        </a>
+        <a href="https://www.instagram.com/bunna.p008" title="Instagram"
+           class="w-11 h-11 rounded-full border border-amber-dark/50 bg-amber-dark/20 flex items-center justify-center text-amber-pale/70 hover:bg-amber-pale hover:text-dark-900 hover:border-amber-pale transition-all duration-300">
+          <i class="fa-brands fa-instagram text-sm"></i>
+        </a>
+        <a href="https://t.me/bunna2603" title="Telegram"
+           class="w-11 h-11 rounded-full border border-amber-dark/50 bg-amber-dark/20 flex items-center justify-center text-amber-pale/70 hover:bg-amber-pale hover:text-dark-900 hover:border-amber-pale transition-all duration-300">
+          <i class="fa-brands fa-telegram text-sm"></i>
+        </a>
+        <a href="https://www.tiktok.com/@idkwhois_me08" title="TikTok"
+           class="w-11 h-11 rounded-full border border-amber-dark/50 bg-amber-dark/20 flex items-center justify-center text-amber-pale/70 hover:bg-amber-pale hover:text-dark-900 hover:border-amber-pale transition-all duration-300">
+          <i class="fa-brands fa-tiktok text-sm"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="hidden md:flex flex-1 justify-center items-center relative">
+      <div class="absolute w-72 h-72 rounded-full border-2 border-amber-pale/30 animate-pulse_ring"></div>
+      <div class="absolute w-64 h-64 rounded-full border border-amber-mid/20"></div>
+      <img
+        class="w-64 h-64 rounded-full object-cover border-4 border-amber-dark/60 shadow-2xl shadow-amber-dark/50 relative z-10"
+        src="./image/photo_2026-02-28_08-15-18.jpg"
+        alt="Profile picture"
+        onerror="this.src='data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'280\' height=\'280\'%3E%3Ccircle cx=\'140\' cy=\'140\' r=\'140\' fill=\'%235c2d0e\'/%3E%3Ctext x=\'140\' y=\'155\' font-size=\'80\' text-anchor=\'middle\' fill=\'%23e8941a\' font-family=\'serif\'%3E✦%3C/text%3E%3C/svg%3E'"
+      >
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-6xl mx-auto px-6 py-24 border-t border-amber-dark/20">
+    <div class="reveal mb-12">
+      <p class="text-amber-pale/50 text-sm uppercase tracking-[0.2em] font-medium mb-3">About me</p>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold text-amber-pale/90 leading-tight">The person<br>behind the work</h2>
+    </div>
+    <div class="reveal grid md:grid-cols-2 gap-12 items-start">
+      <div>
+        <p class="text-amber-pale/70 leading-relaxed text-lg">
+          Hello! My name is PECH BUNNA — I'm a passionate <strong class="text-amber-pale font-medium">Graphic Designer</strong> who loves creating modern, clean, and visually engaging designs. I focus on delivering creative solutions that help brands stand out and communicate effectively with their audience.
+          <br><br>
+          I enjoy working on <strong class="text-amber-pale font-medium">Creative design</strong>, social media graphics, posters, and branding. My goal is to combine creativity with simplicity to create designs that are both beautiful and functional.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="bg-amber-dark/20 border border-amber-dark/40 rounded-2xl p-6 hover:border-amber-pale/40 transition-colors">
+          <span class="font-serif text-4xl font-bold text-amber-pale block mb-1">3+</span>
+          <span class="text-amber-pale/60 text-sm">Internship 3 Months experience</span>
+        </div>
+        <div class="bg-amber-dark/20 border border-amber-dark/40 rounded-2xl p-6 hover:border-amber-pale/40 transition-colors">
+          <span class="font-serif text-4xl font-bold text-amber-pale block mb-1">50+</span>
+          <span class="text-amber-pale/60 text-sm">Projects completed</span>
+        </div>
+        <div class="bg-amber-dark/20 border border-amber-dark/40 rounded-2xl p-6 hover:border-amber-pale/40 transition-colors">
+          <span class="font-serif text-4xl font-bold text-amber-pale block mb-1">5+</span>
+          <span class="text-amber-pale/60 text-sm">Happy clients</span>
+        </div>
+        <div class="bg-amber-dark/20 border border-amber-dark/40 rounded-2xl p-6 hover:border-amber-pale/40 transition-colors">
+          <span class="font-serif text-4xl font-bold text-amber-pale block mb-1">∞</span>
+          <span class="text-amber-pale/60 text-sm">Creative ideas</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="max-w-6xl mx-auto px-6 py-24 border-t border-amber-dark/20">
+    <div class="reveal mb-12">
+      <p class="text-amber-pale/50 text-sm uppercase tracking-[0.2em] font-medium mb-3">What I do</p>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold text-amber-pale/90 leading-tight">My skills &<br>expertise</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+
+      <!-- Photoshop -->
+      <div class="reveal bg-amber-dark/10 border border-amber-dark/40 rounded-2xl p-6 flex flex-col gap-4 hover:border-amber-pale/30 hover:bg-amber-dark/20 transition-all duration-300" style="transition-delay:0.1s">
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 rounded-xl bg-amber-dark/30 border border-amber-dark/50 flex items-center justify-center overflow-hidden">
+            <img src="./image/photoshop.png" alt="Photoshop" class="w-9 h-9 object-contain">
+          </div>
+          <div>
+            <p class="text-amber-pale font-semibold text-lg">Photoshop</p>
+            <p class="text-amber-pale/50 text-sm">Photo retouching, compositing, and digital painting with pixel-perfect precision.</p>
+          </div>
+        </div>
+        <div class="w-full h-1.5 bg-amber-dark/30 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-amber-mid to-amber-pale rounded-full" style="width:92%"></div>
+        </div>
+      </div>
+
+      <!-- Illustrator -->
+      <div class="reveal bg-amber-dark/10 border border-amber-dark/40 rounded-2xl p-6 flex flex-col gap-4 hover:border-amber-pale/30 hover:bg-amber-dark/20 transition-all duration-300" style="transition-delay:0.2s">
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 rounded-xl bg-amber-dark/30 border border-amber-dark/50 flex items-center justify-center overflow-hidden">
+            <img src="./image/illustrator.png" alt="Illustrator" class="w-9 h-9 object-contain">
+          </div>
+          <div>
+            <p class="text-amber-pale font-semibold text-lg">Illustrator</p>
+            <p class="text-amber-pale/50 text-sm">Vector illustrations, icons, logos, and scalable graphics for any medium.</p>
+          </div>
+        </div>
+        <div class="w-full h-1.5 bg-amber-dark/30 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-amber-mid to-amber-pale rounded-full" style="width:87%"></div>
+        </div>
+      </div>
+
+      <!-- After Effects -->
+      <div class="reveal bg-amber-dark/10 border border-amber-dark/40 rounded-2xl p-6 flex flex-col gap-4 hover:border-amber-pale/30 hover:bg-amber-dark/20 transition-all duration-300" style="transition-delay:0.3s">
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 rounded-xl bg-amber-dark/30 border border-amber-dark/50 flex items-center justify-center overflow-hidden">
+            <img src="./image/after-effects.png" alt="After Effects" class="w-9 h-9 object-contain">
+          </div>
+          <div>
+            <p class="text-amber-pale font-semibold text-lg">After Effects</p>
+            <p class="text-amber-pale/50 text-sm">Motion graphics, animated intros, and visual effects for videos and social content.</p>
+          </div>
+        </div>
+        <div class="w-full h-1.5 bg-amber-dark/30 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-amber-mid to-amber-pale rounded-full" style="width:75%"></div>
+        </div>
+      </div>
+
+      <!-- CapCut -->
+      <div class="reveal bg-amber-dark/10 border border-amber-dark/40 rounded-2xl p-6 flex flex-col gap-4 hover:border-amber-pale/30 hover:bg-amber-dark/20 transition-all duration-300" style="transition-delay:0.4s">
+        <div class="flex items-center gap-4">
+          <div class="w-14 h-14 rounded-xl bg-amber-dark/30 border border-amber-dark/50 flex items-center justify-center overflow-hidden">
+            <img src="./image/capcut-icon.webp" alt="CapCut" class="w-9 h-9 object-contain">
+          </div>
+          <div>
+            <p class="text-amber-pale font-semibold text-lg">CapCut</p>
+            <p class="text-amber-pale/50 text-sm">Fast and creative short-form video editing for TikTok, Reels, and social media.</p>
+          </div>
+        </div>
+        <div class="w-full h-1.5 bg-amber-dark/30 rounded-full overflow-hidden">
+          <div class="skill-bar h-full bg-gradient-to-r from-amber-mid to-amber-pale rounded-full" style="width:82%"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="max-w-6xl mx-auto px-6 py-24 border-t border-amber-dark/20">
+    <div class="reveal mb-12">
+      <p class="text-amber-pale/50 text-sm uppercase tracking-[0.2em] font-medium mb-3">Selected work</p>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold text-amber-pale/90 leading-tight">Recent<br><em class="italic text-amber-pale">projects</em></h2>
+    </div>
+
+    <!-- Banner Slider -->
+    <div class="mb-16 overflow-hidden rounded-2xl">
+      <div class="flex w-max animate-slide gap-4">
+        <img src="./image/Brown Banner(3drink)-.jpg" class="h-52 w-auto rounded-xl object-cover flex-shrink-0" alt="Banner 1">
+        <img src="./image/Car poster size 40-100cm.jpg" class="h-52 w-auto rounded-xl object-cover flex-shrink-0" alt="Banner 2">
+        <img src="./image/oppo cover designII.jpg" class="h-52 w-auto rounded-xl object-cover flex-shrink-0" alt="Banner 3">
+        <img src="./image/Car poster size 40-100cm.jpg" class="h-52 w-auto rounded-xl object-cover flex-shrink-0" alt="Banner 4">
+        <img src="./image/oppo cover designII.jpg" class="h-52 w-auto rounded-xl object-cover flex-shrink-0" alt="Banner 5">
+        <img src="./image/Brown Banner(3drink)-.jpg" class="h-52 w-auto rounded-xl object-cover flex-shrink-0" alt="Banner 6">
+      </div>
+    </div>
+
+    <!-- Coffee Posters -->
+    <h3 class="font-serif text-3xl font-bold text-amber-pale italic text-center mb-8">Coffee Poster</h3>
+    <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-6 mb-16">
+
+      <!-- helper macro via repeated cards -->
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Brown poster promotion (3drink).jpg" alt="Café drink promotion poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-mug-hot\'></i></div>'">
+        </div>
+        <div class="p-5">
+          <span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span>
+          <h4 class="font-serif text-amber-pale font-bold text-lg mt-1 mb-2">Café Drink Promotion</h4>
+          <p class="text-amber-pale/55 text-sm leading-relaxed">A warm-toned promotional poster for a 3-drink café special — rich browns, elegant typography, and an inviting visual mood.</p>
+        </div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.1s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/LOGAN CAFFE POSTER.jpg" alt="Café drink promotion poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-mug-hot\'></i></div>'">
+        </div>
+        <div class="p-5">
+          <span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span>
+          <h4 class="font-serif text-amber-pale font-bold text-lg mt-1 mb-2">Drink poster menu</h4>
+          <p class="text-amber-pale/55 text-sm leading-relaxed">Drink menu poster for Logan Caffe — designed like a menu for easy customer viewing. Simple elements, Clear & Fresh.</p>
+        </div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.2s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Brown poster promotion (1drink).jpg" alt="Café drink promotion poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-mug-hot\'></i></div>'">
+        </div>
+        <div class="p-5">
+          <span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span>
+          <h4 class="font-serif text-amber-pale font-bold text-lg mt-1 mb-2">Café Promotion</h4>
+          <p class="text-amber-pale/55 text-sm leading-relaxed">Promotional poster for a 1-drink café special — rich browns, elegant typography, and an inviting visual mood.</p>
+        </div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.1s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/LOGAN CAFFE PROMOTION.jpg" alt="Café promotion" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-mug-hot\'></i></div>'">
+        </div>
+        <div class="p-5">
+          <span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span>
+          <h4 class="font-serif text-amber-pale font-bold text-lg mt-1 mb-2">Café Promotion</h4>
+          <p class="text-amber-pale/55 text-sm leading-relaxed">Logan Caffe limited promotion. Designed with simple elements — clear & fresh.</p>
+        </div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.2s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/poster ទឹកអំពៅយាយហ៊ីម.jpg" alt="Drink menu poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-mug-hot\'></i></div>'">
+        </div>
+        <div class="p-5">
+          <span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span>
+          <h4 class="font-serif text-amber-pale font-bold text-lg mt-1 mb-2">Drink menu poster</h4>
+          <p class="text-amber-pale/55 text-sm leading-relaxed">Drink menu poster designed for easy customer viewing. Simple elements, Clear & Fresh.</p>
+        </div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.3s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Matcha poster Logan caffe.jpg" alt="Matcha poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-mug-hot\'></i></div>'">
+        </div>
+        <div class="p-5">
+          <span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span>
+          <h4 class="font-serif text-amber-pale font-bold text-lg mt-1 mb-2">Drink best seller</h4>
+          <p class="text-amber-pale/55 text-sm leading-relaxed">Matcha latte best seller poster for store. Designed with simple elements — clear & fresh.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Company Posters -->
+    <h3 class="font-serif text-3xl font-bold text-amber-pale italic text-center mb-8">Company Posters</h3>
+    <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-6 mb-16">
+
+      <!-- 15 company poster cards -->
+      <!-- Pattern: each card same structure, just different src -->
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Japan  product poster.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.05s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Japan product III.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.1s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Japan ProductII.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Japan Product IV.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.05s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Japan Product VI.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.1s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Japan Product X.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/gossner poster.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.05s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/salak promotion.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.1s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Khmer new year poster.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/PRING SNACK POSTER.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.05s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Pring green.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.1s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/MI WATCH BLACK poster.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/phone poster oppo.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.05s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Oppo poster 2.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.1s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Phone 4 (3).jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-image\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+    </div>
+
+    <!-- Car Posters -->
+    <h3 class="font-serif text-3xl font-bold text-amber-pale italic text-center mb-8">Car Posters</h3>
+    <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-6">
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Car poster- Size W200cm H250cm.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-car\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.1s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/Car poster- Size W50cm H50cm.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-car\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+      <div class="reveal bg-dark-700 border border-amber-dark/30 rounded-2xl overflow-hidden hover:border-amber-pale/40 hover:-translate-y-1 transition-all duration-300 group" style="transition-delay:0.2s">
+        <div class="aspect-[4/3] overflow-hidden bg-amber-dark/20">
+          <img src="./image/BMW poster.jpg" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" alt=""
+               onerror="this.parentElement.innerHTML='<div class=\'flex items-center justify-center h-full text-amber-pale/30 text-5xl\'><i class=\'fa-solid fa-car\'></i></div>'">
+        </div>
+        <div class="p-4"><span class="text-xs uppercase tracking-widest text-amber-pale/50 font-medium">Poster Design</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-6xl mx-auto px-6 py-24 border-t border-amber-dark/20">
+    <div class="reveal mb-12">
+      <p class="text-amber-pale/50 text-sm uppercase tracking-[0.2em] font-medium mb-3">Get in touch</p>
+      <h2 class="font-serif text-4xl md:text-5xl font-bold text-amber-pale/90 leading-tight">Let's work<br>together</h2>
+    </div>
+    <div class="reveal grid md:grid-cols-2 gap-12">
+
+      <div>
+        <p class="text-amber-pale/70 leading-relaxed text-lg mb-8">
+          Have a project in mind? I'd love to hear about it. Send me a message and let's create something great together.
+        </p>
+        <ul class="flex flex-col gap-4">
+          <li class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-dark/30 border border-amber-dark/50 flex items-center justify-center text-amber-pale/70 flex-shrink-0">
+              <i class="fa-solid fa-envelope text-sm"></i>
+            </div>
+            <a href="mailto:pechbunna512@gmail.com" class="text-amber-pale/70 hover:text-amber-pale transition-colors">pechbunna512@gmail.com</a>
+          </li>
+          <li class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-dark/30 border border-amber-dark/50 flex items-center justify-center text-amber-pale/70 flex-shrink-0">
+              <i class="fa-brands fa-telegram text-sm"></i>
+            </div>
+            <a href="https://t.me/bunna2603" class="text-amber-pale/70 hover:text-amber-pale transition-colors">@bunna2603</a>
+          </li>
+          <li class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-dark/30 border border-amber-dark/50 flex items-center justify-center text-amber-pale/70 flex-shrink-0">
+              <i class="fa-brands fa-instagram text-sm"></i>
+            </div>
+            <a href="https://www.instagram.com/bunna.p008" class="text-amber-pale/70 hover:text-amber-pale transition-colors">@bunna.p008</a>
+          </li>
+          <li class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-dark/30 border border-amber-dark/50 flex items-center justify-center text-amber-pale/70 flex-shrink-0">
+              <i class="fa-solid fa-location-dot text-sm"></i>
+            </div>
+            <span class="text-amber-pale/70">Sensok, Phnom Penh.</span>
+          </li>
+        </ul>
+      </div>
+
+      <form class="flex flex-col gap-5" onsubmit="handleSubmit(event)">
+        <div class="grid grid-cols-2 gap-4">
+          <div class="flex flex-col gap-1.5">
+            <label for="fname" class="text-amber-pale/60 text-sm font-medium">Name</label>
+            <input type="text" id="fname" placeholder="Your name"
+              class="bg-amber-dark/10 border border-amber-dark/40 rounded-xl px-4 py-3 text-amber-pale/90 placeholder-amber-pale/30 focus:outline-none focus:border-amber-pale/60 transition-colors text-sm">
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="email" class="text-amber-pale/60 text-sm font-medium">Email</label>
+            <input type="email" id="email" placeholder="your@email.com"
+              class="bg-amber-dark/10 border border-amber-dark/40 rounded-xl px-4 py-3 text-amber-pale/90 placeholder-amber-pale/30 focus:outline-none focus:border-amber-pale/60 transition-colors text-sm">
+          </div>
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label for="subject" class="text-amber-pale/60 text-sm font-medium">Subject</label>
+          <input type="text" id="subject" placeholder="Project inquiry, collaboration..."
+            class="bg-amber-dark/10 border border-amber-dark/40 rounded-xl px-4 py-3 text-amber-pale/90 placeholder-amber-pale/30 focus:outline-none focus:border-amber-pale/60 transition-colors text-sm">
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label for="message" class="text-amber-pale/60 text-sm font-medium">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell me about your project..."
+            class="bg-amber-dark/10 border border-amber-dark/40 rounded-xl px-4 py-3 text-amber-pale/90 placeholder-amber-pale/30 focus:outline-none focus:border-amber-pale/60 transition-colors text-sm resize-none"></textarea>
+        </div>
+        <button type="submit"
+          class="bg-amber-pale text-dark-900 font-semibold rounded-xl px-6 py-3.5 flex items-center justify-center gap-2 hover:bg-amber-glow transition-colors duration-300 text-sm">
+          <i class="fa-solid fa-paper-plane"></i>
+          Send message
+        </button>
+      </form>
+
+    </div>
+  </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="border-t border-amber-dark/30 bg-dark-800 mt-8">
+  <div class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid md:grid-cols-3 gap-12 mb-12">
+      <div>
+        <span class="font-serif text-amber-pale text-xl font-bold block mb-3">Portfolio</span>
+        <p class="text-amber-pale/50 text-sm leading-relaxed mb-6">Crafting visual experiences that resonate. Open for freelance projects and creative collaborations.</p>
+        <div class="flex gap-2">
+          <a href="https://www.facebook.com/share/1NrKfJaRTQ/" title="Facebook"
+             class="w-9 h-9 rounded-full border border-amber-dark/50 bg-amber-dark/20 flex items-center justify-center text-amber-pale/60 hover:bg-amber-pale hover:text-dark-900 hover:border-amber-pale transition-all duration-300 text-sm">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com/bunna.p008" title="Instagram"
+             class="w-9 h-9 rounded-full border border-amber-dark/50 bg-amber-dark/20 flex items-center justify-center text-amber-pale/60 hover:bg-amber-pale hover:text-dark-900 hover:border-amber-pale transition-all duration-300 text-sm">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://t.me/bunna2603" title="Telegram"
+             class="w-9 h-9 rounded-full border border-amber-dark/50 bg-amber-dark/20 flex items-center justify-center text-amber-pale/60 hover:bg-amber-pale hover:text-dark-900 hover:border-amber-pale transition-all duration-300 text-sm">
+            <i class="fa-brands fa-telegram"></i>
+          </a>
+          <a href="https://www.tiktok.com/@idkwhois_me08" title="TikTok"
+             class="w-9 h-9 rounded-full border border-amber-dark/50 bg-amber-dark/20 flex items-center justify-center text-amber-pale/60 hover:bg-amber-pale hover:text-dark-900 hover:border-amber-pale transition-all duration-300 text-sm">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <p class="text-amber-pale font-semibold text-sm uppercase tracking-widest mb-4">Navigation</p>
+        <ul class="flex flex-col gap-2">
+          <li><a href="#" class="text-amber-pale/50 text-sm hover:text-amber-pale transition-colors">Home</a></li>
+          <li><a href="#about" class="text-amber-pale/50 text-sm hover:text-amber-pale transition-colors">About</a></li>
+          <li><a href="#skills" class="text-amber-pale/50 text-sm hover:text-amber-pale transition-colors">Skills</a></li>
+          <li><a href="#projects" class="text-amber-pale/50 text-sm hover:text-amber-pale transition-colors">Projects</a></li>
+          <li><a href="#contact" class="text-amber-pale/50 text-sm hover:text-amber-pale transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="text-amber-pale font-semibold text-sm uppercase tracking-widest mb-4">Services</p>
+        <ul class="flex flex-col gap-2">
+          <li><a href="#skills" class="text-amber-pale/50 text-sm hover:text-amber-pale transition-colors">Graphic Design</a></li>
+          <li><a href="#skills" class="text-amber-pale/50 text-sm hover:text-amber-pale transition-colors">Poster Design</a></li>
+          <li><a href="#skills" class="text-amber-pale/50 text-sm hover:text-amber-pale transition-colors">Adobe Tools</a></li>
+          <li><a href="#contact" class="text-amber-pale/50 text-sm hover:text-amber-pale transition-colors">Freelance Work</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-amber-dark/20 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-amber-pale/40 text-sm">
+      <p>&copy; 2026 Portfolio. All rights reserved.</p>
+      <p>Made with <span class="text-amber-pale">♥</span> in Phnom Penh</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const reveals = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => io.observe(el));
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type="submit"]');
+    const orig = btn.innerHTML;
+    btn.innerHTML = '<i class="fa-solid fa-check"></i> Message sent!';
+    btn.classList.add('bg-green-500');
+    btn.classList.remove('bg-amber-pale');
+    setTimeout(() => {
+      btn.innerHTML = orig;
+      btn.classList.remove('bg-green-500');
+      btn.classList.add('bg-amber-pale');
+      e.target.reset();
+    }, 3000);
+  }
+</script>
+</body>
